@@ -1,0 +1,10 @@
+methods:
+  - code: card
+    name: Credit card
+    feePercent: 1.5
+  - code: twint
+    name: TWINT
+    feePercent: 1.3
+  - code: invoice
+    name: Invoice
+    feePercent: 0
