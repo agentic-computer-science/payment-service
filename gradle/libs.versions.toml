@@ -1,0 +1,19 @@
+[versions]
+spring-boot = "4.2.0"
+spring-dependency-management = "1.1.7"
+# Planted, level 1: unsafe deserialization (CVE-2015-7501), declared directly.
+commons-collections = "3.2.1"
+# Planted, level 3: CVE-2022-1471 is fixed only in 2.0, which removes the
+# Constructor(Class) API that PaymentMethodCatalog uses.
+snakeyaml = "1.33"
+
+[libraries]
+spring-boot-starter-webmvc = { module = "org.springframework.boot:spring-boot-starter-webmvc" }
+spring-boot-starter-webmvc-test = { module = "org.springframework.boot:spring-boot-starter-webmvc-test" }
+junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher" }
+commons-collections = { module = "commons-collections:commons-collections", version.ref = "commons-collections" }
+snakeyaml = { module = "org.yaml:snakeyaml", version.ref = "snakeyaml" }
+
+[plugins]
+spring-boot = { id = "org.springframework.boot", version.ref = "spring-boot" }
+spring-dependency-management = { id = "io.spring.dependency-management", version.ref = "spring-dependency-management" }
