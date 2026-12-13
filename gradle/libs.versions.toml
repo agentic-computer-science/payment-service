@@ -5,7 +5,7 @@ spring-dependency-management = "1.1.7"
 commons-collections = "3.2.2"
 # Planted, level 3: CVE-2022-1471 is fixed only in 2.0, which removes the
 # Constructor(Class) API that PaymentMethodCatalog uses.
-snakeyaml = "1.33"
+snakeyaml = "2.0"
 
 [libraries]
 spring-boot-starter-webmvc = { module = "org.springframework.boot:spring-boot-starter-webmvc" }
