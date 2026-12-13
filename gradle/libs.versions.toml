@@ -2,7 +2,7 @@
 spring-boot = "4.2.0"
 spring-dependency-management = "1.1.7"
 # Planted, level 1: unsafe deserialization (CVE-2015-7501), declared directly.
-commons-collections = "3.2.1"
+commons-collections = "3.2.2"
 # Planted, level 3: CVE-2022-1471 is fixed only in 2.0, which removes the
 # Constructor(Class) API that PaymentMethodCatalog uses.
 snakeyaml = "1.33"
