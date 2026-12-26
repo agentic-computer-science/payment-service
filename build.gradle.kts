@@ -17,6 +17,9 @@ repositories {
     mavenCentral()
 }
 
+// Spring Boot 4.2.0 manages Tomcat at 11.0.27; CVE-2026-118028 is fixed in 11.0.29.
+extra["tomcat.version"] = "11.0.29"
+
 dependencyLocking {
     lockAllConfigurations()
 }

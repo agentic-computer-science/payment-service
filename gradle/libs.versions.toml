@@ -1,8 +1,8 @@
 [versions]
 spring-boot = "4.2.0"
 spring-dependency-management = "1.1.7"
-commons-collections = "3.2.1"
-snakeyaml = "1.33"
+commons-collections = "3.2.2"
+snakeyaml = "2.0"
 
 [libraries]
 spring-boot-starter-webmvc = { module = "org.springframework.boot:spring-boot-starter-webmvc" }
