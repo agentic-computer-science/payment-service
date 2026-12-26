@@ -9,6 +9,7 @@ import java.util.Optional;
 import org.springframework.stereotype.Component;
 import org.yaml.snakeyaml.TypeDescription;
 import org.yaml.snakeyaml.Yaml;
+import org.yaml.snakeyaml.LoaderOptions;
 import org.yaml.snakeyaml.constructor.Constructor;
 
 /** Loads the payment methods the service accepts from payment-methods.yml on the classpath. */
@@ -33,7 +34,7 @@ public class PaymentMethodCatalog {
     }
 
     static PaymentMethods parse(InputStream in) {
-        Constructor constructor = new Constructor(PaymentMethods.class);
+        Constructor constructor = new Constructor(PaymentMethods.class, new LoaderOptions());
         TypeDescription root = new TypeDescription(PaymentMethods.class);
         root.addPropertyParameters("methods", PaymentMethod.class);
         constructor.addTypeDescription(root);
