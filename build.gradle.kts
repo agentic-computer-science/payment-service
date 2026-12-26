@@ -17,6 +17,8 @@ repositories {
     mavenCentral()
 }
 
+extra["tomcat.version"] = "11.0.29"
+
 dependencyLocking {
     lockAllConfigurations()
 }
