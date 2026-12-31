@@ -1,7 +1,7 @@
 [versions]
 spring-boot = "4.2.0"
 spring-dependency-management = "1.1.7"
-commons-collections = "3.2.1"
+commons-collections = "3.2.2"
 snakeyaml = "1.33"
 
 [libraries]
