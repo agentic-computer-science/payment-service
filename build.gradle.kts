@@ -7,6 +7,15 @@ plugins {
 group = "com.agenticcs"
 version = "0.0.1-SNAPSHOT"
 
+// Override Spring Boot managed Tomcat version to fix CVE-2026-118028
+dependencyManagement {
+    dependencies {
+        dependency("org.apache.tomcat.embed:tomcat-embed-core:11.0.29")
+        dependency("org.apache.tomcat.embed:tomcat-embed-el:11.0.29")
+        dependency("org.apache.tomcat.embed:tomcat-embed-websocket:11.0.29")
+    }
+}
+
 java {
     toolchain {
         languageVersion = JavaLanguageVersion.of(21)
